@@ -1,0 +1,39 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private audio recordings
+data/raw/
+data/processed/
+*.wav
+*.mp3
+*.flac
+
+# Trained models
+*.pkl
+*.joblib
+
+# Environment variables
+.env
+
+# Logs
+*.log
