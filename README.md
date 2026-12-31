@@ -52,6 +52,5 @@ and signal characterization.
 
 ## Disclaimer
 
-This project is intended for educational and experimental
-purposes only. It is not a validated medical device and
-must not be used for clinical decision-making.
+This project is intended for educational and experimental purposes only. 
+It is not a validated medical device and must not be used for clinical decision-making.
