@@ -37,3 +37,16 @@ data/processed/
 
 # Logs
 *.log
+
+# Private experimental annotations
+data/annotations/recording_log.csv
+data/annotations/event_annotations.csv
+
+# Private experimental videos
+data/reference/
+*.mp4
+*.mov
+*.avi
+
+# Additional audio formats
+*.m4a
