@@ -45,10 +45,63 @@ extraction and supervised machine learning.
 - Matplotlib
 - Streamlit
 
-## Project Status
+## Preliminary Experimental Results
 
-Under development — Phase 1: Audio acquisition
-and signal characterization.
+A 60-second respiratory recording was acquired using
+Soundcore P20i Bluetooth earbuds through Windows WASAPI.
+
+### Acquisition specifications
+
+| Parameter | Value |
+|---|---|
+| Sampling frequency | 16 kHz |
+| Audio resolution | PCM 16-bit |
+| Channels | Mono |
+| Recording duration | 60 seconds |
+| Manual respiratory rate | 13 breaths/min |
+
+### Signal characterization
+
+![Respiratory signal](results/figures/respiratory_signal.png)
+
+### Harmonic analysis
+
+Spectral analysis revealed a respiratory fundamental
+frequency of approximately 0.212 Hz and a dominant
+second harmonic at approximately 0.422 Hz.
+
+![Harmonic analysis](results/figures/harmonic_analysis.png)
+
+The dominant second harmonic resulted in respiratory
+rate overestimation when selecting the strongest
+spectral component.
+
+### Algorithm comparison
+
+![Algorithm comparison](results/figures/algorithm_comparison.png)
+
+Autocorrelation estimated a respiratory rate of
+12.698 breaths/min, with an absolute error of
+0.302 breaths/min relative to the manual reference.
+
+These results represent a preliminary single-participant,
+single-recording feasibility experiment.
+
+## Development Roadmap
+
+- [x] Bluetooth audio acquisition
+- [x] Signal quality assessment
+- [x] RMS envelope extraction
+- [x] Automatic peak detection
+- [x] Autocorrelation analysis
+- [x] FFT and Welch spectral analysis
+- [x] Harmonic analysis
+- [ ] Multi-session dataset acquisition
+- [ ] Respiratory phase annotation
+- [ ] Acoustic feature extraction
+- [ ] Machine learning classification
+- [ ] Independent performance evaluation
+- [ ] Interactive dashboard
 
 ## Disclaimer
 
